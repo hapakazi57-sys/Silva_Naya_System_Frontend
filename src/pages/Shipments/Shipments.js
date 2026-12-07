@@ -88,7 +88,7 @@ if (r.value.status !== s.status && MSG_KIND[r.value.status]) {
               <div className="actions">
                 <button className="btn btn-sm btn-ghost" onClick={() => onView(r.id)}>View</button>
                 {r.status !== 'DELIVERED' && <button className="btn btn-sm btn-ghost" onClick={() => changeStatus(r)}>Status</button>}
-                {(r.status === 'ARRIVED' || r.status === 'READY_FOR_PICKUP') && <button className="btn btn-sm btn-success" onClick={() => onDeliver(r)}>Deliver</button>}
+                {(r.status === 'ARRIVED' || r.status === 'ALREADY_PICKED_UP') && <button className="btn btn-sm btn-success" onClick={() => onDeliver(r)}>Delivered</button>}
                 {r.status !== 'DELIVERED' && <button className="btn btn-sm btn-ghost" onClick={() => onForm(r)}>Edit</button>}
               </div>
             ) },

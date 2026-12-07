@@ -32,7 +32,7 @@ function template(kind, s, company) {
 
 export default function ShipmentMessage({ s, kind, onClose }) {
   const co = useCompany();
-  const company = co?.companyName || 'SILVA NAYA COMPANY LTD';
+  const company = co?.companyName || 'SILVA NAYA COMPANY LIMITED';
   const [text, setText] = useState(() => template(kind, s, company));
   const href = `${s.customer?.phone ? waLink(s.customer.phone) : 'https://wa.me/'}?text=${encodeURIComponent(text)}`;
 
